@@ -1,0 +1,22 @@
+{
+  "name": "fc-computer",
+  "version": "1.0.0",
+  "description": "FC Computer - A playable 3D browser soccer game",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static HTML build complete'",
+    "lint": "echo 'No linting configured for static HTML project'"
+  },
+  "keywords": [
+    "game",
+    "soccer",
+    "football",
+    "3d"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
